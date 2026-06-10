@@ -1,0 +1,21 @@
+# General / OS
+.DS_Store
+.directory
+*.log
+
+# IDEs and editors
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# Flutter / Dart (app/ directory)
+app/build/
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.metadata
+
+# Rust (ssh_core/ directory)
+ssh_core/target/
